@@ -13,7 +13,7 @@ constexpr float THEFT_THRESHOLD = 0.35f, CRASH_THRESHOLD = 3.0f;
 constexpr unsigned long REPORT_MS = 5000;
 
 
-constexpr char APN[] = "YOUR_APN";
-constexpr char MQTT_HOST[] = "YOUR_BROKER_HOST";
+constexpr char APN[] = "APN";
+constexpr char MQTT_HOST[] = "MQTT_BROKER_HOST";
 constexpr char MQTT_CLIENT[] = "tracker-demo-001";
-constexpr char MQTT_TOPIC[] = "demo/tracker001/telemetry";
+constexpr char MQTT_TOPIC[] = "tracker001/telemetry";
